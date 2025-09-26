@@ -1,2 +1,2 @@
-# Assignment
-Assignment for Frontend Trainees
+# Assignment - Frontend Trainees (React)
+This is a complete frontend assignment implementation...
